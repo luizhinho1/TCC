@@ -33,7 +33,7 @@
        imagem principal do site */
 
     --imagem-hero:
-        url("images/hero.jpg");
+        url("../img/Fundtitulo.jpg");
 }
 
 /* ==========================================
@@ -80,13 +80,9 @@ body {
 }
 
 img {
-
-    max-width:
-        100%;
-
-    display:
-        block;
-
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
 
 a {
@@ -377,15 +373,7 @@ h2 {
 
 }
 
-.marca__logo {
 
-    height:
-        42px;
-
-    width:
-        auto;
-
-}
 
 .menu {
 
@@ -2842,4 +2830,16 @@ p:not(.etapa__rotulo):not(.form__msg) {
 
     }
 
+}
+.marca {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.marca__logo {
+    width: 140px !important;
+    height: auto !important;
+    max-width: none !important;
+    display: block;
 }
